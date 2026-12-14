@@ -1,6 +1,6 @@
 # LeetCode 75
 
-**Progresso** · 4/75 · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
+**Progresso** · 5/75 · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
 
 Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já tenha feito a questão em outra lista, vou refazê-la do zero.
 
@@ -12,5 +12,6 @@ Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já 
 | 02 | [1071. Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | 14/12/2026 | [C++](Array-String/1071-greatest-common-divisor-of-strings/solution.cpp) · [Notas](Array-String/1071-greatest-common-divisor-of-strings/README.md) | 16 e 21/12/2026 |
 | 03 | [1431. Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | 14/12/2026 | [C++](Array-String/1431-kids-with-the-greatest-number-of-candies/solution.cpp) · [Notas](Array-String/1431-kids-with-the-greatest-number-of-candies/README.md) | 16 e 21/12/2026 |
 | 04 | [605. Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | 14/12/2026 | [C++](Array-String/0605-can-place-flowers/solution.cpp) · [Notas](Array-String/0605-can-place-flowers/README.md) | 16 e 21/12/2026 |
+| 05 | [345. Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | 14/12/2026 | [C++](Array-String/0345-reverse-vowels-of-a-string/solution.cpp) · [Notas](Array-String/0345-reverse-vowels-of-a-string/README.md) | 16 e 21/12/2026 |
 
 Para registrar uma solução, use o [modelo de anotações](MODELO.md).
