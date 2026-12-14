@@ -14,16 +14,14 @@ public:
             ++j;
         }
 
-        if (i < word1.length()) {
-            while (i < word1.length()) {
-                merged += word1[i];
-                ++i;
-            }
-        } else if (j < word2.length()) {
-            while (j < word2.length()) {
-                merged += word2[j];
-                ++j;
-            }
+        while (i < word1.length()) {
+            merged += word1[i];
+            ++i;
+        }
+
+        while (j < word2.length()) {
+            merged += word2[j];
+            ++j;
         }
 
         return merged;

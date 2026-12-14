@@ -29,13 +29,13 @@ Considere `n = word1.size()` e `m = word2.size()`.
 | `abcd` | `pq` | `apbqcd` | Sobram letras na primeira palavra |
 | `a` | `b` | `ab` | A primeira letra vem de word1 |
 
-## O que simplificar na revisão
+## Por que os dois laços finais são independentes?
 
-Os dois laços finais já verificam se há letras restantes. Remover o `if` e o `else if` mantém o resultado, pois um laço cuja condição começa falsa executa zero vezes. Outra opção é usar um único índice, já que os dois avançam juntos durante a alternância.
+Removi o `if` e o `else if` porque cada `while` já verifica se a palavra ainda tem letras. Se uma palavra for maior, só o laço dela executa. Se as duas tiverem o mesmo tamanho, nenhum dos dois executa.
 
 ## Explicação em inglês
 
 I take one character from each word in turn, starting with the first word. Once either word runs out, I append the remaining characters from the other word in order. Each character is appended exactly once, so the running time is linear in the combined length.
 
 - [ ] 16/12/2026 — Refazer sem consultar a solução.
-- [ ] 21/12/2026 — Explicar em voz alta e simplificar os laços finais.
+- [ ] 21/12/2026 — Explicar em voz alta por que no máximo um dos dois laços finais executa.
