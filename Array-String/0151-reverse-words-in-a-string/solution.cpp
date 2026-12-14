@@ -1,27 +1,30 @@
-#include <algorithm>
-#include <cstddef>
-#include <sstream>
-#include <string>
-#include <vector>
-
 class Solution {
 public:
-    std::string reverseWords(std::string s) {
-        std::stringstream ss(s);
-        std::vector<std::string> words;
-        std::string word;
-        while (ss >> word) {
-            words.push_back(word);
+    string reverseWords(string s) {
+        int write = 0;
+        int n = s.length();
+        
+        for(int read = 0; read < n; read++){
+            if(s[read] == ' '){
+                continue;
+            }
+            if(write > 0 && s[read-1] == ' ' ){
+                s[write] = ' ';
+                write++;
+            }
+            s[write] = s[read];
+            write++;
         }
-
-        std::reverse(words.begin(), words.end());
-        std::string fim;
-        for (std::size_t i = 0; i < words.size(); ++i) {
-            fim += words[i];
-            if (i + 1 < words.size()) {
-                fim += ' ';
+        s.resize(write);
+        reverse(s.begin(), s.end());
+        int lastReverse = 0;
+        for(int i = 0; i < s.length();i++){
+            if(s[i] == ' '){
+                reverse(s.begin()+lastReverse, s.begin()+i);
+                lastReverse = i+1;
             }
         }
-        return fim;
+        reverse(s.begin()+lastReverse,s.end());
+        return s;
     }
 };
