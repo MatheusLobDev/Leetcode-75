@@ -1,6 +1,6 @@
 # LeetCode 75
 
-**Progresso** · 2/75 · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
+**Progresso** · 3/75 · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
 
 Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já tenha feito a questão em outra lista, vou refazê-la do zero.
 
@@ -10,5 +10,6 @@ Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já 
 |---|---|---|---|---|
 | 01 | [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | 14/12/2026 | [C++](Array-String/1768-merge-strings-alternately/solution.cpp) · [Notas](Array-String/1768-merge-strings-alternately/README.md) | 16 e 21/12/2026 |
 | 02 | [1071. Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | 14/12/2026 | [C++](Array-String/1071-greatest-common-divisor-of-strings/solution.cpp) · [Notas](Array-String/1071-greatest-common-divisor-of-strings/README.md) | 16 e 21/12/2026 |
+| 03 | [1431. Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | 14/12/2026 | [C++](Array-String/1431-kids-with-the-greatest-number-of-candies/solution.cpp) · [Notas](Array-String/1431-kids-with-the-greatest-number-of-candies/README.md) | 16 e 21/12/2026 |
 
 Para registrar uma solução, use o [modelo de anotações](MODELO.md).
