@@ -1,6 +1,8 @@
 # LeetCode 75
 
-**Progresso** · 8/75 · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
+**Progresso** · 9/75 (12%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
+
+**Array / String** · 9/9 concluídas em 15/12/2026
 
 Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já tenha feito a questão em outra lista, vou refazê-la do zero.
 
@@ -16,5 +18,6 @@ Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já 
 | 06 | [151. Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | 14/12/2026 | [C++](Array-String/0151-reverse-words-in-a-string/solution.cpp) · [Notas](Array-String/0151-reverse-words-in-a-string/README.md) | 16 e 21/12/2026 |
 | 07 | [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | 14/12/2026 | [C++](Array-String/0238-product-of-array-except-self/solution.cpp) · [Notas](Array-String/0238-product-of-array-except-self/README.md) | 16 e 21/12/2026 |
 | 08 | [443. String Compression](https://leetcode.com/problems/string-compression/) | 15/12/2026 | [C++](Array-String/0443-string-compression/solution.cpp) · [Notas](Array-String/0443-string-compression/README.md) | 17 e 22/12/2026 |
+| 09 | [334. Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/) | 15/12/2026 | [C++](Array-String/0334-increasing-triplet-subsequence/solution.cpp) · [Notas](Array-String/0334-increasing-triplet-subsequence/README.md) | 17 e 22/12/2026 |
 
 Para registrar uma solução, use o [modelo de anotações](MODELO.md).
