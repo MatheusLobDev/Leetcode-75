@@ -1,10 +1,10 @@
 # LeetCode 75
 
-**Progresso** · 12/75 (16%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
+**Progresso** · 13/75 (17,33%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
 
 **Array / String** · 9/9 concluídas em 15/12/2026
 
-**Two Pointers** · 3/4 concluídas
+**Two Pointers** · 4/4 concluídas em 16/12/2026
 
 Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já tenha feito a questão em outra lista, vou refazê-la do zero.
 
@@ -24,5 +24,6 @@ Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já 
 | 10 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | 16/12/2026 | [C++](Two-Pointers/0283-move-zeroes/solution.cpp) · [Notas](Two-Pointers/0283-move-zeroes/README.md) | 18 e 23/12/2026 |
 | 11 | [392. Is Subsequence](https://leetcode.com/problems/is-subsequence/) | 16/12/2026 | [C++](Two-Pointers/0392-is-subsequence/solution.cpp) · [Notas](Two-Pointers/0392-is-subsequence/README.md) | 18 e 23/12/2026 |
 | 12 | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | 16/12/2026 | [C++](Two-Pointers/0011-container-with-most-water/solution.cpp) · [Notas](Two-Pointers/0011-container-with-most-water/README.md) | 18 e 23/12/2026 |
+| 13 | [1679. Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | 16/12/2026 | [C++](Two-Pointers/1679-max-number-of-k-sum-pairs/solution.cpp) · [Notas](Two-Pointers/1679-max-number-of-k-sum-pairs/README.md) | 18 e 23/12/2026 |
 
 Para registrar uma solução, use o [modelo de anotações](MODELO.md).
