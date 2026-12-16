@@ -1,10 +1,10 @@
 # LeetCode 75
 
-**Progresso** · 10/75 (13,33%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
+**Progresso** · 11/75 (14,67%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
 
 **Array / String** · 9/9 concluídas em 15/12/2026
 
-**Two Pointers** · 1/4 concluída
+**Two Pointers** · 2/4 concluídas
 
 Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já tenha feito a questão em outra lista, vou refazê-la do zero.
 
@@ -22,5 +22,6 @@ Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já 
 | 08 | [443. String Compression](https://leetcode.com/problems/string-compression/) | 15/12/2026 | [C++](Array-String/0443-string-compression/solution.cpp) · [Notas](Array-String/0443-string-compression/README.md) | 17 e 22/12/2026 |
 | 09 | [334. Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/) | 15/12/2026 | [C++](Array-String/0334-increasing-triplet-subsequence/solution.cpp) · [Notas](Array-String/0334-increasing-triplet-subsequence/README.md) | 17 e 22/12/2026 |
 | 10 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | 16/12/2026 | [C++](Two-Pointers/0283-move-zeroes/solution.cpp) · [Notas](Two-Pointers/0283-move-zeroes/README.md) | 18 e 23/12/2026 |
+| 11 | [392. Is Subsequence](https://leetcode.com/problems/is-subsequence/) | 16/12/2026 | [C++](Two-Pointers/0392-is-subsequence/solution.cpp) · [Notas](Two-Pointers/0392-is-subsequence/README.md) | 18 e 23/12/2026 |
 
 Para registrar uma solução, use o [modelo de anotações](MODELO.md).
