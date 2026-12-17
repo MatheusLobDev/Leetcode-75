@@ -1,12 +1,12 @@
 # LeetCode 75
 
-**Progresso** · 15/75 (20%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
+**Progresso** · 16/75 (21,33%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
 
 **Array / String** · 9/9 concluídas em 15/12/2026
 
 **Two Pointers** · 4/4 concluídas em 16/12/2026
 
-**Sliding Window** · 2/4 concluídas
+**Sliding Window** · 3/4 concluídas
 
 Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já tenha feito a questão em outra lista, vou refazê-la do zero.
 
@@ -29,5 +29,6 @@ Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já 
 | 13 | [1679. Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | 16/12/2026 | [C++](Two-Pointers/1679-max-number-of-k-sum-pairs/solution.cpp) · [Notas](Two-Pointers/1679-max-number-of-k-sum-pairs/README.md) | 18 e 23/12/2026 |
 | 14 | [643. Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | 17/12/2026 | [C++](Sliding-Window/0643-maximum-average-subarray-i/solution.cpp) · [Notas](Sliding-Window/0643-maximum-average-subarray-i/README.md) | 19 e 24/12/2026 |
 | 15 | [1456. Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | 17/12/2026 | [C++](Sliding-Window/1456-maximum-number-of-vowels-in-a-substring-of-given-length/solution.cpp) · [Notas](Sliding-Window/1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md) | 19 e 24/12/2026 |
+| 16 | [1004. Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | 17/12/2026 | [C++](Sliding-Window/1004-max-consecutive-ones-iii/solution.cpp) · [Notas](Sliding-Window/1004-max-consecutive-ones-iii/README.md) | 19 e 24/12/2026 |
 
 Para registrar uma solução, use o [modelo de anotações](MODELO.md).
