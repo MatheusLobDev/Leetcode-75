@@ -1,12 +1,12 @@
 # LeetCode 75
 
-**Progresso** · 16/75 (21,33%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
+**Progresso** · 17/75 (22,67%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
 
 **Array / String** · 9/9 concluídas em 15/12/2026
 
 **Two Pointers** · 4/4 concluídas em 16/12/2026
 
-**Sliding Window** · 3/4 concluídas
+**Sliding Window** · 4/4 concluídas em 17/12/2026
 
 Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já tenha feito a questão em outra lista, vou refazê-la do zero.
 
@@ -30,5 +30,6 @@ Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já 
 | 14 | [643. Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | 17/12/2026 | [C++](Sliding-Window/0643-maximum-average-subarray-i/solution.cpp) · [Notas](Sliding-Window/0643-maximum-average-subarray-i/README.md) | 19 e 24/12/2026 |
 | 15 | [1456. Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | 17/12/2026 | [C++](Sliding-Window/1456-maximum-number-of-vowels-in-a-substring-of-given-length/solution.cpp) · [Notas](Sliding-Window/1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md) | 19 e 24/12/2026 |
 | 16 | [1004. Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | 17/12/2026 | [C++](Sliding-Window/1004-max-consecutive-ones-iii/solution.cpp) · [Notas](Sliding-Window/1004-max-consecutive-ones-iii/README.md) | 19 e 24/12/2026 |
+| 17 | [1493. Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/) | 17/12/2026 | [C++](Sliding-Window/1493-longest-subarray-of-1s-after-deleting-one-element/solution.cpp) · [Notas](Sliding-Window/1493-longest-subarray-of-1s-after-deleting-one-element/README.md) | 19 e 24/12/2026 |
 
 Para registrar uma solução, use o [modelo de anotações](MODELO.md).
