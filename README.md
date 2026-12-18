@@ -1,6 +1,6 @@
 # LeetCode 75
 
-**Progresso** · 18/75 (24%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
+**Progresso** · 19/75 (25,33%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
 
 **Array / String** · 9/9 concluídas em 15/12/2026
 
@@ -8,7 +8,7 @@
 
 **Sliding Window** · 4/4 concluídas em 17/12/2026
 
-**Hash Map / Set** · 1/4 concluída
+**Hash Map / Set** · 2/4 concluídas
 
 Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já tenha feito a questão em outra lista, vou refazê-la do zero.
 
@@ -34,5 +34,6 @@ Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já 
 | 16 | [1004. Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | 17/12/2026 | [C++](Sliding-Window/1004-max-consecutive-ones-iii/solution.cpp) · [Notas](Sliding-Window/1004-max-consecutive-ones-iii/README.md) | 19 e 24/12/2026 |
 | 17 | [1493. Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/) | 17/12/2026 | [C++](Sliding-Window/1493-longest-subarray-of-1s-after-deleting-one-element/solution.cpp) · [Notas](Sliding-Window/1493-longest-subarray-of-1s-after-deleting-one-element/README.md) | 19 e 24/12/2026 |
 | 18 | [2215. Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/) | 18/12/2026 | [C++](Hash-Map-Set/2215-find-the-difference-of-two-arrays/solution.cpp) · [Notas](Hash-Map-Set/2215-find-the-difference-of-two-arrays/README.md) | 20 e 25/12/2026 |
+| 19 | [1207. Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | 18/12/2026 | [C++](Hash-Map-Set/1207-unique-number-of-occurrences/solution.cpp) · [Notas](Hash-Map-Set/1207-unique-number-of-occurrences/README.md) | 20 e 25/12/2026 |
 
 Para registrar uma solução, use o [modelo de anotações](MODELO.md).
