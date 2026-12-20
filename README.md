@@ -1,6 +1,6 @@
 # LeetCode 75
 
-**Progresso** · 20/75 (26,67%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
+**Progresso** · 21/75 (28%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
 
 **Array / String** · 9/9 concluídas em 15/12/2026
 
@@ -8,7 +8,7 @@
 
 **Sliding Window** · 4/4 concluídas em 17/12/2026
 
-**Hash Map / Set** · 3/4 concluídas
+**Hash Map / Set** · 4/4 concluídas em 20/12/2026
 
 Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já tenha feito a questão em outra lista, vou refazê-la do zero.
 
@@ -36,5 +36,6 @@ Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já 
 | 18 | [2215. Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/) | 18/12/2026 | [C++](Hash-Map-Set/2215-find-the-difference-of-two-arrays/solution.cpp) · [Notas](Hash-Map-Set/2215-find-the-difference-of-two-arrays/README.md) | 20 e 25/12/2026 |
 | 19 | [1207. Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | 18/12/2026 | [C++](Hash-Map-Set/1207-unique-number-of-occurrences/solution.cpp) · [Notas](Hash-Map-Set/1207-unique-number-of-occurrences/README.md) | 20 e 25/12/2026 |
 | 20 | [1657. Determine if Two Strings Are Close](https://leetcode.com/problems/determine-if-two-strings-are-close/) | 18/12/2026 | [C++](Hash-Map-Set/1657-determine-if-two-strings-are-close/solution.cpp) · [Notas](Hash-Map-Set/1657-determine-if-two-strings-are-close/README.md) | 20 e 25/12/2026 |
+| 21 | [2352. Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | 20/12/2026 | [C++](Hash-Map-Set/2352-equal-row-and-column-pairs/solution.cpp) · [Notas](Hash-Map-Set/2352-equal-row-and-column-pairs/README.md) | 22 e 27/12/2026 |
 
 Para registrar uma solução, use o [modelo de anotações](MODELO.md).
