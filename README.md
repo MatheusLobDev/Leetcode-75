@@ -1,6 +1,6 @@
 # LeetCode 75
 
-**Progresso** · 23/75 (30,67%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
+**Progresso** · 24/75 (32%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
 
 **Array / String** · 9/9 concluídas em 15/12/2026
 
@@ -11,6 +11,8 @@
 **Prefix Sum** · 2/2 concluídas em 21/12/2026
 
 **Hash Map / Set** · 4/4 concluídas em 20/12/2026
+
+**Stack** · 1/3 concluída
 
 Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já tenha feito a questão em outra lista, vou refazê-la do zero.
 
@@ -41,5 +43,6 @@ Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já 
 | 21 | [2352. Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | 20/12/2026 | [C++](Hash-Map-Set/2352-equal-row-and-column-pairs/solution.cpp) · [Notas](Hash-Map-Set/2352-equal-row-and-column-pairs/README.md) | 22 e 27/12/2026 |
 | 22 | [1732. Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | 20/12/2026 | [C++](Prefix-Sum/1732-find-the-highest-altitude/solution.cpp) · [Notas](Prefix-Sum/1732-find-the-highest-altitude/README.md) | 22 e 27/12/2026 |
 | 23 | [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | 21/12/2026 | [C++](Prefix-Sum/0724-find-pivot-index/solution.cpp) · [Notas](Prefix-Sum/0724-find-pivot-index/README.md) | 23 e 28/12/2026 |
+| 24 | [2390. Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/) | 21/12/2026 | [C++](Stack/2390-removing-stars-from-a-string/solution.cpp) · [Notas](Stack/2390-removing-stars-from-a-string/README.md) | 23 e 28/12/2026 |
 
 Para registrar uma solução, use o [modelo de anotações](MODELO.md).
