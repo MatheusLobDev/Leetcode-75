@@ -1,6 +1,6 @@
 # LeetCode 75
 
-**Progresso** · 22/75 (29,33%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
+**Progresso** · 23/75 (30,67%) · [Lista oficial](https://leetcode.com/studyplan/leetcode-75/)
 
 **Array / String** · 9/9 concluídas em 15/12/2026
 
@@ -8,7 +8,7 @@
 
 **Sliding Window** · 4/4 concluídas em 17/12/2026
 
-**Prefix Sum** · 1/2 concluída
+**Prefix Sum** · 2/2 concluídas em 21/12/2026
 
 **Hash Map / Set** · 4/4 concluídas em 20/12/2026
 
@@ -40,5 +40,6 @@ Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já 
 | 20 | [1657. Determine if Two Strings Are Close](https://leetcode.com/problems/determine-if-two-strings-are-close/) | 18/12/2026 | [C++](Hash-Map-Set/1657-determine-if-two-strings-are-close/solution.cpp) · [Notas](Hash-Map-Set/1657-determine-if-two-strings-are-close/README.md) | 20 e 25/12/2026 |
 | 21 | [2352. Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | 20/12/2026 | [C++](Hash-Map-Set/2352-equal-row-and-column-pairs/solution.cpp) · [Notas](Hash-Map-Set/2352-equal-row-and-column-pairs/README.md) | 22 e 27/12/2026 |
 | 22 | [1732. Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | 20/12/2026 | [C++](Prefix-Sum/1732-find-the-highest-altitude/solution.cpp) · [Notas](Prefix-Sum/1732-find-the-highest-altitude/README.md) | 22 e 27/12/2026 |
+| 23 | [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | 21/12/2026 | [C++](Prefix-Sum/0724-find-pivot-index/solution.cpp) · [Notas](Prefix-Sum/0724-find-pivot-index/README.md) | 23 e 28/12/2026 |
 
 Para registrar uma solução, use o [modelo de anotações](MODELO.md).
