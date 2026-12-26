@@ -2,6 +2,12 @@
 
 Array / String · Algoritmo guloso · [Solução em C++](solution.cpp)
 
+## Revisão de 26/12/2026
+
+Na [segunda implementação](revisao-2026-12-26.cpp), começo com o primeiro elemento e procuro uma tripla antes de atualizar o par. Quando chego ao segundo teste, já sei que o valor atual é menor ou igual a `second`. Se ele supera `first`, posso usá-lo como fim de um par sem aumentar `second`.
+
+A variável `third` ficou sem uso porque retorno assim que encontro o terceiro valor. Para aceitar também vetores vazios, seria preciso verificar o tamanho antes de ler `nums[0]`.
+
 ## Por que dois candidatos funcionam?
 
 Um contador falha em `[1, 5, 3]`. Tanto 5 quanto 3 são maiores que 1, mas o 3 não estende o par `[1, 5]`. Ele melhora esse par para `[1, 3]`, que aceita mais valores como terceiro elemento.

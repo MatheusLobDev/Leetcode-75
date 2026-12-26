@@ -43,4 +43,4 @@ Na volta, `j` começa no último índice. Com `j++`, a segunda iteração tentav
 I store the product of everything to the left of each index in the output array. Then I scan from right to left and multiply each entry by the running product on its right. I update the running product after using it, so the current element stays out of its own result.
 
 - [ ] 16/12/2026 — Refazer sem consultar a solução.
-- [ ] 21/12/2026 — Explicar o que vale `mult` antes de cada multiplicação e por que a solução funciona com zeros.
+- [x] 21/12/2026 — Explicar o que vale `mult` antes de cada multiplicação e por que a solução funciona com zeros. Revisão oral em 26/12/2026.
