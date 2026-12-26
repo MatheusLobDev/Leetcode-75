@@ -2,6 +2,12 @@
 
 Prefix Sum · [Solução em C++](solution.cpp)
 
+## Revisão de 26/12/2026
+
+Na [revisão com prefixos e sufixos inclusivos](revisao-2026-12-26.cpp), `prefix[k]` e `sufix[k]` incluem o pivô. Se as somas estritamente à esquerda e à direita são L e R, comparar L + x com R + x equivale a comparar L com R. Por exemplo, no índice 3 de `[1, 7, 3, 6, 5, 6]`, ambas as somas incluem 6 e valem 17.
+
+As três passagens levam O(n) de tempo e os dois vetores usam O(n) de espaço auxiliar. A posição `sufix[n]` serve de base para a soma de trás para frente. A posição `prefix[n]` fica sem uso.
+
 ## Por que comparar antes de atualizar a soma?
 
 Calculo `somaTotal` com `accumulate`. No início de cada iteração, `somaLeft` contém apenas os valores anteriores a `i`. Por isso, a soma à direita é `somaTotal - somaLeft - nums[i]`.

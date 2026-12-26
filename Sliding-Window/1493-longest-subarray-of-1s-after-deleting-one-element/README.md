@@ -54,4 +54,4 @@ Quando há pelo menos um zero no vetor, posso excluir o zero dentro da melhor ja
 I keep a window with at most one zero and count the ones inside it. When a second zero enters, I move the left boundary past the previous zero. If the array contains only ones, I subtract one from the result because exactly one deletion is required.
 
 - [ ] 19/12/2026 — Refazer sem consultar a solução.
-- [ ] 24/12/2026 — Explicar a diferença entre inverter um zero na 1004 e excluir um elemento na 1493.
+- [x] 24/12/2026 — Explicar a diferença entre inverter um zero na 1004 e excluir um elemento na 1493. Revisão oral em 26/12/2026.
