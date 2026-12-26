@@ -46,4 +46,4 @@ A última conta tem largura zero porque os ponteiros se encontraram. Os índices
 I start with the widest pair and keep track of the largest area. If I keep the shorter wall and move the other wall inward, the width shrinks and the water level cannot rise above the shorter wall. That means I can safely discard the shorter wall and try the next pair.
 
 - [ ] 18/12/2026 — Refazer sem consultar a solução.
-- [ ] 23/12/2026 — Explicar por que mover o ponteiro da parede mais baixa é seguro mesmo quando a área seguinte diminui.
+- [x] 23/12/2026 — Explicar por que mover o ponteiro da parede mais baixa é seguro mesmo quando a área seguinte diminui. Revisão oral em 26/12/2026.

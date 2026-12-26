@@ -2,7 +2,13 @@
 
 Array / String · [Solução em C++ no formato do LeetCode](solution.cpp)
 
-## Raciocínio
+## Revisão de 26/12/2026
+
+Na [revisão com stringstream](revisao-2026-12-26.cpp), cada leitura com `ss >> token` pula os espaços e extrai uma palavra. Inverto o vetor de palavras e reconstruo a string com um espaço entre palavras consecutivas.
+
+A leitura e a reconstrução levam O(n) de tempo amortizado. Limpar `s` não libera a cópia que está no fluxo nem as palavras guardadas no vetor. O espaço auxiliar é O(n).
+
+## Raciocínio da versão com dois ponteiros
 
 Uso `read` para percorrer a entrada e `write` para indicar a próxima posição de escrita. Ignoro os espaços e só insiro um separador quando encontro o começo de outra palavra. A condição `write > 0` evita um espaço antes da primeira palavra. Como a escrita nunca ultrapassa a leitura, posso reutilizar a própria string. No fim, `resize(write)` descarta o trecho que sobrou.
 
