@@ -2,7 +2,15 @@
 
 Sliding Window · Janela variável · [Solução em C++ no formato do LeetCode](solution.cpp)
 
-## Raciocínio
+## Revisão de 26/12/2026
+
+Na [segunda implementação](revisao-2026-12-26.cpp), calculo o tamanho com `r - l + 1`. Isso elimina o contador de comprimento e o tratamento separado de `k = 0`.
+
+Quando chega um zero sem trocas disponíveis, avanço `l` até passar pelo primeiro zero. A busca sempre termina porque `nums[r]` é zero. Se `k = 0`, esse é o único zero no trecho considerado. Ao passar por ele, `l = r + 1` e o tamanho da janela fica em zero.
+
+O valor de `actualK` permanece em zero durante a busca. O `break` encerra o laço assim que retiro o zero. Cada ponteiro avança no máximo n vezes, mantendo o tempo O(n) e o espaço auxiliar O(1).
+
+## Raciocínio da primeira versão
 
 Procuro o maior trecho consecutivo com no máximo `k` zeros. Cada zero na janela consome uma troca. Uso `actualK` para guardar quantas trocas ainda tenho, `actualArray` para o comprimento atual e `maxArray` para o melhor comprimento encontrado.
 
