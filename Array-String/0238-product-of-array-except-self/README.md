@@ -2,6 +2,10 @@
 
 Array / String · Produtos de prefixo e sufixo · [Solução em C++ no formato do LeetCode](solution.cpp)
 
+## Revisão de 26/12/2026
+
+Na [segunda implementação](revisao-2026-12-26.cpp), inicializo a saída com uns. Na ida, calculo cada prefixo usando o anterior e o elemento imediatamente à esquerda. Na volta, `vezes` faz o papel do acumulador que chamei de `mult` na primeira versão. As duas soluções levam O(n) de tempo e O(1) de espaço auxiliar, excluindo a saída.
+
 ## O que representa `mult`?
 
 Na ida, antes de processar a posição `i`, `mult` é o produto dos números à esquerda dela. Guardo esse valor em `esq` e só depois incluo `nums[i]` no acumulador. Para `[1, 2, 3, 4]`, obtenho `[1, 1, 2, 6]`.
