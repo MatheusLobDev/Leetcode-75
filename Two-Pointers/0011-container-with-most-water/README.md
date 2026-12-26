@@ -2,7 +2,11 @@
 
 Two Pointers · Escolha gulosa · [Solução em C++ no formato do LeetCode](solution.cpp)
 
-## Raciocínio
+## Revisão de 26/12/2026
+
+Na [segunda implementação](revisao-2026-12-26.cpp), começo com a melhor área em zero. Calculo a área do par atual antes de mover um ponteiro. Assim, avalio as extremidades dentro do laço e paro antes de calcular uma área de largura zero. Para n paredes, faço n − 1 cálculos de área. A primeira versão fazia n.
+
+## Raciocínio da primeira versão
 
 Começo pelas extremidades, que dão a maior largura. Calculo a área inicial antes do laço. A cada passo, movo o ponteiro da parede mais baixa e comparo a nova área com a melhor que já encontrei. Em caso de empate, movo o da direita.
 
