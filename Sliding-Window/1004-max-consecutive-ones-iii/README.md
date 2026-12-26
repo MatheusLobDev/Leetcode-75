@@ -54,4 +54,4 @@ Uma alternativa é contar os zeros dentro da janela. Enquanto houver mais de `k`
 I keep the longest window ending at each position that contains at most k zeros. When a new zero enters and all flips are in use, I move the left boundary past the oldest zero and reuse that flip. Both pointers only move forward, so the total running time is linear.
 
 - [ ] 19/12/2026 — Refazer sem consultar a solução.
-- [ ] 24/12/2026 — Explicar por que a troca pode ser reutilizada e por que o laço interno mantém o tempo linear.
+- [x] 24/12/2026 — Explicar por que a troca pode ser reutilizada e por que o laço interno mantém o tempo linear. Revisão oral em 26/12/2026.

@@ -2,7 +2,15 @@
 
 Sliding Window · Janela variável · [Solução em C++ no formato do LeetCode](solution.cpp)
 
-## Raciocínio
+## Revisão de 26/12/2026
+
+Na [segunda implementação](revisao-2026-12-26.cpp), guardo o comprimento total da maior janela com no máximo um zero. Quando entra um segundo zero, avanço `left` até passar pelo anterior. A janela continua com um zero, então `delet` permanece verdadeiro. O `break` encerra a busca.
+
+Desconto uma posição no retorno porque preciso excluir exatamente um elemento. Se houver um zero na janela, excluo esse zero. Se só houver uns, excluo um deles. Assim, o mesmo cálculo cobre os dois casos em O(n) de tempo e O(1) de espaço auxiliar.
+
+**In English** · I track the length of the longest window containing at most one zero. I subtract one from its length because I have to delete exactly one element, even if every element is a one.
+
+## Raciocínio da primeira versão
 
 Na [questão 1004](../1004-max-consecutive-ones-iii/README.md), eu podia transformar zeros em uns. Aqui preciso excluir exatamente um elemento. Por isso mantenho uma janela com no máximo um zero e uso `actualSub` para contar apenas os uns dentro dela.
 
