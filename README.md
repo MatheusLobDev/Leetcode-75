@@ -44,6 +44,6 @@ Cada questão conta uma vez, depois de resolvida nesta rodada. Mesmo que eu já 
 | 22 | [1732. Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | 20/12/2026 | [C++](Prefix-Sum/1732-find-the-highest-altitude/solution.cpp) · [Notas](Prefix-Sum/1732-find-the-highest-altitude/README.md) | 22 e 27/12/2026 |
 | 23 | [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | 21/12/2026 | [C++](Prefix-Sum/0724-find-pivot-index/solution.cpp) · [Notas](Prefix-Sum/0724-find-pivot-index/README.md) | 23 e 28/12/2026 |
 | 24 | [2390. Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/) | 21/12/2026 | [C++](Stack/2390-removing-stars-from-a-string/solution.cpp) · [Notas](Stack/2390-removing-stars-from-a-string/README.md) | 23 e 28/12/2026 |
-| 25 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | 26/12/2026 | [C++](Stack/0735-asteroid-collision/solution.cpp) · [Notas](Stack/0735-asteroid-collision/README.md) | 28/12/2026 e 02/01/2027 |
+| 25 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | 29/12/2026 | [C++](Stack/0735-asteroid-collision/solution.cpp) · [Notas](Stack/0735-asteroid-collision/README.md) | 31/12/2026 e 05/01/2027 |
 
 Para registrar uma solução, use o [modelo de anotações](MODELO.md).

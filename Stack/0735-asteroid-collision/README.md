@@ -37,5 +37,5 @@ Cada asteroide entra e sai da pilha no máximo uma vez. O tempo total é **O(n)*
 
 I keep the surviving asteroids on a stack. A collision is possible only when the top asteroid moves right and the incoming one moves left. I pop smaller asteroids until the incoming one is destroyed or no further collision is possible. If their sizes match, both are destroyed. I push the incoming asteroid only if it survives.
 
-- [ ] 28/12/2026 — Refazer sem consulta e simular uma colisão em cadeia.
-- [ ] 02/01/2027 — Explicar por que o laço interno mantém o tempo linear.
+- [ ] 31/12/2026 — Refazer sem consulta e simular uma colisão em cadeia.
+- [ ] 05/01/2027 — Explicar por que o laço interno mantém o tempo linear.
